@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="title">Логин</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="/favicon.ico">
+</head>
+<body>
+    <div id="login">
+        <h1>Login</h1>
+        <div class="input">
+            <input type="password" name="password" id="psw" placeholder="Введите пароль">
+            <input type="button" value="Войти" id="enter" onclick="Login()">
+            <label for="password" id="wrong">Неверный пароль</label>
+        </div>
+        <div class="anytext">
+            <hr>
+            <h3>Не помните пароль?</h3>
+            <input type="button" value="Восстановить" id="recoverybtn" onclick="Recovery()">
+        </div>
+    </div>
+    <div id="recovery">
+        <h1>Recovery</h1>
+        <hr>
+        <p>Damn..</p>
+        <img src="damn.png" alt="cat" width="150px" height="150px">
+        <p>Your password: admin</p>
+        <hr>
+        <input type="button" value="Back" id="back" onclick="Back()">
+    </div>
+    <div id="main">
+        <h1>Welcome</h1>
+        <hr>
+        <p>How are you today?</p>
+        <img src="cat.gif" alt="cat" width="150px" height="150px">
+        <p>Like that?</p>
+        <hr>
+        <input type="button" value="Back" id="back" onclick="Back()">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
